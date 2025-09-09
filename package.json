@@ -1,0 +1,21 @@
+{
+"name": "kimi-sidebar",
+"displayName": "Kimi Chat",
+"description": "Open Kimi right inside VS Code",
+"version": "0.1.0",
+"engines": { "vscode": "^1.74.0" },
+"categories": ["Other"],
+"activationEvents": [],
+"main": "./extension.js",
+"icon": "icon.png",
+"contributes": {
+"views": {
+"explorer": [
+{
+"id": "kimiView",
+"name": "Kimi"
+}
+]
+}
+}
+}
